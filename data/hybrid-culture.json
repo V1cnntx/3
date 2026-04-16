@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "name": "Hybrid Culture",
+    "tagline": "Train Hard. Look Sharp. Live Different.",
+    "description": "La primera marca chilena que fusiona el rendimiento del Crossfit y Gym con la estética del Streetwear premium.",
+    "instagram": "https://www.instagram.com/hybridculturecl",
+    "founded": "2023",
+    "country": "Chile"
+  },
+  "kpis": [
+    { "id": "followers", "label": "Seguidores Instagram", "value": 4800, "suffix": "+", "prefix": "" },
+    { "id": "products", "label": "Productos en catálogo", "value": 38, "suffix": "+", "prefix": "" },
+    { "id": "orders", "label": "Pedidos completados", "value": 320, "suffix": "+", "prefix": "" },
+    { "id": "satisfaction", "label": "Satisfacción del cliente", "value": 98, "suffix": "%", "prefix": "" }
+  ],
+  "growth": {
+    "labels": ["Ago 23", "Sep 23", "Oct 23", "Nov 23", "Dic 23", "Ene 24", "Feb 24", "Mar 24"],
+    "followers": [200, 480, 900, 1400, 2100, 2800, 3700, 4800],
+    "revenue": [1, 2.5, 4, 6.5, 10, 14, 19, 26]
+  },
+  "categories": [
+    {
+      "id": "crossfit",
+      "label": "Crossfit",
+      "icon": "⚡",
+      "tagline": "Engineered for WODs",
+      "description": "Prendas técnicas que aguantan los entrenamientos más exigentes. Telas de alta compresión, costuras reforzadas y diseño que no te limita.",
+      "products": ["Shorts de entrenamiento", "Camisetas dry-fit", "Leggings de compresión", "Crop tops técnicos"]
+    },
+    {
+      "id": "gym",
+      "label": "Gym",
+      "icon": "🏋️",
+      "tagline": "Built for Gains",
+      "description": "El estilo del gym elevado. Diseños que se ven tan bien fuera del rack como dentro. Ropa que acompaña tu progreso.",
+      "products": ["Tanks oversized", "Joggers premium", "Hoodies de entrenamiento", "Shorts 5 pulgadas"]
+    },
+    {
+      "id": "street",
+      "label": "Streetwear",
+      "icon": "🔥",
+      "tagline": "Street-Ready Aesthetics",
+      "description": "La cultura de la calle, el gym y el deporte en una sola identidad. Piezas que hacen ruido en cualquier contexto.",
+      "products": ["Hoodies gráficos", "Tees oversize", "Gorras premium", "Sets coordinados"]
+    }
+  ],
+  "differentiators": [
+    {
+      "title": "Premium Accesible",
+      "desc": "Calidad de marca internacional a precio justo. Creemos que el estilo no debe ser exclusivo."
+    },
+    {
+      "title": "Identidad Híbrida",
+      "desc": "No somos solo ropa deportiva ni solo streetwear. Somos la fusión que el mercado chileno necesitaba."
+    },
+    {
+      "title": "Comunidad Real",
+      "desc": "Construida desde las comunidades de Crossfit y gym de Chile. Sabemos lo que necesitas porque somos como tú."
+    },
+    {
+      "title": "Diseño Local",
+      "desc": "100% chileno. Diseñado, producido y distribuido desde Chile para el mundo."
+    }
+  ]
+}
